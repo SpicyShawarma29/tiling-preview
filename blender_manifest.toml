@@ -1,0 +1,25 @@
+schema_version = "1.0.0"
+
+id = "tiling_preview"
+version = "1.0.0"
+name = "Tiling Preview"
+tagline = "See textures tile in the UV Editor, in all directions, U or V"
+maintainer = "SpicyShawarma"
+type = "add-on"
+
+tags = ["UV", "Material"]
+
+blender_version_min = "5.0.0"
+
+license = [
+  "SPDX:GPL-3.0-or-later",
+]
+
+[permissions]
+files = "Open the custom image you choose"
+
+[build]
+paths_exclude_pattern = [
+  "__pycache__/",
+  "*.zip",
+]
