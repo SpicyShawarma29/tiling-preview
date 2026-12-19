@@ -1,10 +1,12 @@
 schema_version = "1.0.0"
 
 id = "tiling_preview"
-version = "1.0.0"
+version = "1.0.1"
 name = "Tiling Preview"
 tagline = "See textures tile in the UV Editor, in all directions, U or V"
 maintainer = "SpicyShawarma"
+website = "https://github.com/SpicyShawarma29/tiling-preview"
+support = "https://github.com/SpicyShawarma29/tiling-preview/issues"
 type = "add-on"
 
 tags = ["UV", "Material"]
